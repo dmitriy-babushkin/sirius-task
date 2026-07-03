@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сломанный день — DeliverGo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="bg-decor" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3 3 20h18L12 3Z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-name">DeliverGo <em>Ops</em></span>
+    </div>
+    <div class="topbar-actions">
+      <span id="clock" class="clock" hidden></span>
+      <button id="restartBtn" class="btn btn-ghost btn-sm" title="Начать заново" hidden>Сбросить</button>
+    </div>
+  </header>
+
+  <!-- Панель показателей -->
+  <section id="kpiBar" class="kpi-bar" hidden></section>
+
+  <main id="stage" class="stage">
+    <!-- сюда рендерятся экраны -->
+  </main>
+
+  <footer class="footer">
+    <span>Прототип · сценарий «Сломанный день» · DeliverGo</span>
+  </footer>
+
+  <script src="js/metrics.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
